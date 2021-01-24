@@ -14,7 +14,10 @@ https://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-dataset
 
 # 1. DATA 
 
-1.1 Which datasets will we use? We will need at least two types of data sets: (1) the GHCN dataset of temperatures from stations; and (2) the stations dataset.
+1.1 Which datasets will we use? We will need at least two types of data sets: 
+(1) the GHCN dataset of temperatures from stations; and 
+(2) the stations dataset.
+
   -- However, we need to determine which GHCN dataset to use. There are at least 4 different kinds: unadjusted, adjusted, adjusted-cleaned, and homogenized. 
   -- We may want to use the closest to raw data, but at least cleaned for duplicate records. As such, maybe the “GHCN-adj_cleaned” will be best. 
 
